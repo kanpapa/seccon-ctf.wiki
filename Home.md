@@ -20,7 +20,7 @@ https://github.com/kanpapa/ctf/blob/master/v.c
 https://kanpapa.com/today/2015/12/seccon-ctf-2015-online-write-up.html
 
 ### Steganography 1 (Stegano) Score:100
-https://kanpapa.com/today/2015/12/seccon-ctf-2015-online-write-up.html
+https://github.com/kanpapa/ctf/blob/master/ctffile.c
 
 ## SECCON CTF 2014
 ### Write Up
