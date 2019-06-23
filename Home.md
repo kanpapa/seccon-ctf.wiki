@@ -1,5 +1,9 @@
 # Welcome to the ctf wiki!
 
+## SECCON Reiwa CTF
+### Write Up
+https://kanpapa.com/today/2019/05/seccon-reiwa-ctf.html
+
 ## SECCON CTF 2018
 ### Write Up
 https://kanpapa.com/today/2018/10/seccon-2018-online-ctf-write-up.html
