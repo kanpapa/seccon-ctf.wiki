@@ -1,4 +1,4 @@
-# Welcome to the ctf wiki!
+# Welcome to the seccon-ctf wiki!
 
 ## SECCON Reiwa CTF
 ### Write Up
